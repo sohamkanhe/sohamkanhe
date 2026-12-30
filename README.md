@@ -24,7 +24,10 @@ Building across **AI/RAG & Agents**, **Data Engineering**, **Full-Stack Systems*
 ## 🏆 Achievements
 
 - 🧩 Solved **450+ LeetCode** problems.
-- 📄 Published a research paper titled **"IoT based Smart Bird Repellent"** in **IEEE Xplore**.
+- 📄 Published **3 research papers** in **IEEE Xplore**:
+  - [IoT based Smart Bird Repellent](https://ieeexplore.ieee.org/document/11140354)
+  - [Laryngeal Disease Detection using Machine Learning](https://ieeexplore.ieee.org/document/11546972)
+  - [Autonomous Drone Navigation Using Reinforcement Learning](https://ieeexplore.ieee.org/document/11378297)
 - 💡 Published a **patent** in the **Indian Patent Office Journal** (May 2025).
 - 🥉 Secured **4th place** for **Best Project** in the Departmental Competition.
 
@@ -92,6 +95,7 @@ Actively contributing bug fixes and edge-case hardening to major open-source lib
 - [IBM Full Stack Software Developer Professional Certificate](https://www.coursera.org/account/accomplishments/professional-cert/I62QPWK5M22E)
 - [IBM DevOps and Software Engineering](https://www.coursera.org/account/accomplishments/professional-cert/65XR51DJ8SGQ)
 - [IBM AI Developer Professional Certificate](https://coursera.org/verify/professional-cert/5NLHOCP2TJVG)
+- [IBM Applied DevOps Engineering](https://coursera.org/verify/professional-cert/3B8IMM74BEGH)
 
 ---
 
